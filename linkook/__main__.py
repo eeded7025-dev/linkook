@@ -1,4 +1,4 @@
 from .linkook import main
 
 if __name__ == "__main__":
-    main()
+    main(python -m linkook) {username}
